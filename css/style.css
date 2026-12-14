@@ -114,12 +114,12 @@ p { margin: 0 0 1em; }
 }
 .hero__bg {
   position: absolute; inset: 0;
-  background-size: cover; background-position: center 35%;
+  background-size: cover; background-position: right center;
 }
 .hero__bg::after {
   content: ""; position: absolute; inset: 0;
   background:
-    linear-gradient(90deg, rgba(2,17,46,.96) 0%, rgba(2,17,46,.82) 45%, rgba(2,17,46,.35) 100%),
+    linear-gradient(90deg, rgba(2,17,46,.95) 0%, rgba(2,17,46,.8) 38%, rgba(2,17,46,.15) 75%, rgba(2,17,46,0) 100%),
     linear-gradient(0deg, rgba(2,17,46,.9) 0%, transparent 40%);
 }
 .hero__content { position: relative; max-width: 1160px; }
@@ -127,7 +127,7 @@ p { margin: 0 0 1em; }
   font-size: clamp(2.6rem, 7vw, 5rem);
   font-weight: 900; font-style: italic; text-transform: uppercase;
   letter-spacing: -.02em;
-  max-width: 13ch;
+  max-width: 11ch;
 }
 .hero h1 span { display: inline-block; }
 .hero__text { font-size: clamp(1.02rem, 1.6vw, 1.2rem); max-width: 520px; color: #dfe6f5; }
@@ -324,7 +324,7 @@ p { margin: 0 0 1em; }
   :root { --header-h: 68px; }
   .header__logo img { height: 50px; }
   .hero { min-height: 88vh; padding-bottom: 70px; }
-  .hero__bg { background-position: 60% center; }
+  .hero__bg { background-position: 78% center; }
   .hero__bg::after { background: linear-gradient(0deg, rgba(2,17,46,.97) 10%, rgba(2,17,46,.7) 60%, rgba(2,17,46,.55) 100%); }
   .hero__actions .btn { width: 100%; }
   .pillars { grid-template-columns: 1fr; margin-top: 44px; }
