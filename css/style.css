@@ -193,7 +193,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Grade de horários ---------- */
 .schedule-wrap { overflow-x: auto; border-radius: var(--radius); box-shadow: var(--shadow); background: var(--white); }
-.schedule { width: 100%; min-width: 720px; border-collapse: collapse; }
+.schedule { width: 100%; min-width: 800px; border-collapse: collapse; }
 .schedule th, .schedule td { padding: 16px 12px; text-align: center; border-bottom: 1px solid #e6eaf2; }
 .schedule thead th { background: var(--navy); color: var(--white); font-family: var(--font-head); font-weight: 800; text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; }
 .schedule tbody th { font-family: var(--font-head); font-weight: 900; font-style: italic; color: var(--navy); white-space: nowrap; text-align: left; padding-left: 22px; }
@@ -203,7 +203,10 @@ p { margin: 0 0 1em; }
 .pill--kids { background: #fff1dc; color: #9a4f00; }
 .pill--ini { background: #e4ecff; color: #173d8f; }
 .pill--av { background: #ffe0c2; color: #8a3a00; }
+.pill--livre { background: linear-gradient(135deg, var(--orange), var(--orange-2)); color: var(--navy); }
 .note { margin-top: 20px; color: var(--muted); }
+.note + .note { margin-top: 6px; }
+.note strong { color: var(--navy); }
 
 /* ---------- Professor ---------- */
 .coach { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; align-items: center; }
@@ -229,6 +232,7 @@ p { margin: 0 0 1em; }
 .plan__price small { font-size: 1.1rem; vertical-align: top; margin-right: 4px; position: relative; top: .5em; }
 .plan__price span { font-size: 1rem; font-weight: 700; color: var(--muted); }
 .plan__desc { color: var(--muted); flex: 1; }
+.plan__label { display: block; font-family: var(--font-head); font-weight: 800; font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--orange); margin-bottom: 4px; }
 .plan--featured { background: var(--navy); border-color: var(--orange); transform: scale(1.04); box-shadow: var(--shadow); }
 .plan--featured h3, .plan--featured .plan__price { color: var(--white); }
 .plan--featured .plan__price span, .plan--featured .plan__desc { color: var(--muted-dark); }
