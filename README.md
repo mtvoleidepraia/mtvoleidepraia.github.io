@@ -71,7 +71,7 @@ As alterações podem ser feitas direto pelo GitHub: abra o arquivo, clique no �
 
 | Quero mudar… | Onde |
 |---|---|
-| **Número do WhatsApp** | Em **dois lugares**: na constante `WHATSAPP`, no início do `js/main.js` (só dígitos, com 55 e DDD, ex.: `5583996416209`), e no número exibido na seção **LOCAL** do `index.html` |
+| **Número do WhatsApp** | Em **dois lugares**: na constante `WHATSAPP`, no início do `js/main.js` (só dígitos, com 55 e DDD, ex.: `5583991659475`), e no número exibido na seção **LOCAL** do `index.html` |
 | **Horário de uma turma** | Em **dois lugares** do `index.html`: no card da turma, na seção **CATEGORIAS**, e na tabela da seção **GRADE DE HORÁRIOS** |
 | **Preços** | Seção **PLANOS** do `index.html`. Se mudar o nome de um plano, ajuste também as opções do campo "Plano" na seção **PRÉ-INSCRIÇÃO** |
 | **Textos** | Na seção correspondente do `index.html` |
@@ -107,6 +107,6 @@ Se uma mudança não aparecer, espere alguns minutos e recarregue a página com 
 
 ## Contato
 
-- **WhatsApp:** [(83) 99641-6209](https://wa.me/5583996416209)
+- **WhatsApp:** [(83) 99165-9475](https://wa.me/5583991659475)
 - **Instagram:** [@mtvoleidepraia](https://www.instagram.com/mtvoleidepraia/)
 - **Local:** Arena Maré Alta — Rua Vig. Virgínio, 650, Jardim Tavares, Campina Grande – PB

@@ -3,7 +3,7 @@
    ========================================================= */
 
 // Número do WhatsApp: código do país (55) + DDD (83) + número, só dígitos.
-const WHATSAPP = "5583996416209";
+const WHATSAPP = "5583991659475";
 
 function linkWhats(mensagem) {
   return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(mensagem);
