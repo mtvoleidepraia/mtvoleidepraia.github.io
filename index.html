@@ -289,11 +289,46 @@
     </section>
 
     <!-- ===== GALERIA ===== -->
-    <section class="gallery" aria-label="Fotos dos treinos">
-      <img src="img/treino-1.jpg" alt="Turma reunida na quadra de areia após o treino" loading="lazy">
-      <img src="img/treino-2.jpg" alt="Professor e alunos sorrindo na arena" loading="lazy">
-      <img src="img/treino-3.jpg" alt="Alunos treinando à noite na quadra" loading="lazy">
+    <section class="section section--sand" id="galeria">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Galeria</p>
+          <h2>Nossos treinos <span>na areia</span></h2>
+          <p class="section__lead">Um pouco do dia a dia do MT: evolução, parceria e muita diversão em quadra.</p>
+        </header>
+
+        <div class="gallery">
+          <button type="button" class="gallery__item gallery__item--a" data-index="0">
+            <img src="img/treino-1.jpg" alt="Turma reunida na quadra de areia após o treino" loading="lazy" width="1600" height="1066">
+            <span class="gallery__caption">Turma reunida após o treino</span>
+          </button>
+          <button type="button" class="gallery__item gallery__item--b" data-index="1">
+            <img src="img/treino-2.jpg" alt="Professor e alunos sorrindo na arena" loading="lazy" width="1200" height="900">
+            <span class="gallery__caption">Professor e alunos na arena</span>
+          </button>
+          <button type="button" class="gallery__item gallery__item--c" data-index="2">
+            <img src="img/treino-3.jpg" alt="Alunos treinando à noite na quadra" loading="lazy" width="900" height="1200">
+            <span class="gallery__caption">Treino noturno</span>
+          </button>
+          <a href="https://www.instagram.com/mtvoleidepraia/" class="gallery__insta" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="dot"/></svg>
+            <span class="gallery__insta-title">Mais fotos e vídeos</span>
+            <span class="gallery__insta-handle">@mtvoleidepraia</span>
+          </a>
+        </div>
+      </div>
     </section>
+
+    <!-- Visualizador de fotos (galeria) -->
+    <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+      <button type="button" class="lightbox__close" data-lb="close" aria-label="Fechar">&times;</button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" data-lb="prev" aria-label="Foto anterior">&#8249;</button>
+      <figure class="lightbox__figure">
+        <img id="lightboxImg" src="" alt="">
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" data-lb="next" aria-label="Próxima foto">&#8250;</button>
+    </dialog>
 
     <!-- ===== PLANOS ===== -->
     <section class="section" id="planos">

@@ -108,8 +108,47 @@ form.querySelectorAll("input, select").forEach(function (campo) {
   campo.addEventListener("input", function () { campo.classList.remove("is-invalid"); });
 });
 
+// Galeria: visualizador de fotos
+const lightbox = document.getElementById("lightbox");
+const lbImg = document.getElementById("lightboxImg");
+const lbCaption = document.getElementById("lightboxCaption");
+const fotos = Array.from(document.querySelectorAll(".gallery__item"));
+let fotoAtual = 0;
+
+function mostrarFoto(i) {
+  fotoAtual = (i + fotos.length) % fotos.length;
+  const img = fotos[fotoAtual].querySelector("img");
+  lbImg.src = img.src;
+  lbImg.alt = img.alt;
+  lbCaption.textContent = fotos[fotoAtual].querySelector(".gallery__caption").textContent;
+}
+
+if (lightbox && typeof lightbox.showModal === "function") {
+  fotos.forEach(function (btn, i) {
+    btn.addEventListener("click", function () {
+      mostrarFoto(i);
+      lightbox.showModal();
+    });
+  });
+  lightbox.addEventListener("click", function (e) {
+    const acao = e.target.closest("[data-lb]");
+    if (acao) {
+      if (acao.dataset.lb === "close") lightbox.close();
+      if (acao.dataset.lb === "prev") mostrarFoto(fotoAtual - 1);
+      if (acao.dataset.lb === "next") mostrarFoto(fotoAtual + 1);
+    } else if (!e.target.closest(".lightbox__figure img")) {
+      lightbox.close(); // clique fora da foto fecha
+    }
+  });
+  lightbox.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") mostrarFoto(fotoAtual - 1);
+    if (e.key === "ArrowRight") mostrarFoto(fotoAtual + 1);
+  });
+  lightbox.addEventListener("close", function () { fotos[fotoAtual].focus(); });
+}
+
 // Animação suave ao rolar
-const revelar = document.querySelectorAll(".section__head, .info-row, .pillar, .card, .plan, .coach__text, .form, .location__text");
+const revelar = document.querySelectorAll(".section__head, .info-row, .pillar, .card, .plan, .coach__text, .form, .location__text, .gallery");
 if ("IntersectionObserver" in window) {
   const obs = new IntersectionObserver(function (entradas) {
     entradas.forEach(function (ent) {
